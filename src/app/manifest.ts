@@ -19,7 +19,7 @@ export default function manifest(): MetadataRoute.Manifest {
     icons: [
       {
         src: "/me.jpg",
-        sizes: "460x460",
+        sizes: "512x512",
         type: "image/jpeg",
         purpose: "any",
       },
